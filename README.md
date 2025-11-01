@@ -10,7 +10,7 @@
 | Genre | Romance / Drama |
 | Rating | ⭐ 7.8/10 |
 
-### Cast
+### Cast Sample
 - Ryan Gosling as Noah Calhoun
 - Rachel McAdams as Allie Hamilton
 
